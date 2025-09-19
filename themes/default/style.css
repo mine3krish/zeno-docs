@@ -1,0 +1,7 @@
+body { font-family: sans-serif; margin: 2rem; line-height: 1.6; }
+    h1, h2, h3 { margin-top: 1.5rem; }
+    article { margin-bottom: 2rem; }
+    .date { color: gray; font-size: 0.9rem; }
+    a { color: #007acc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 3rem; font-size: 0.8rem; color: gray; }

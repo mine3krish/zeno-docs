@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zeno Docs - Documentation</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markdown.min.js"></script>
+</head>
+<body class="docs-home">
+  <nav class="docs-navbar">
+  <div class="navbar-container">
+    <div class="navbar-brand">
+      <a href="/" class="brand-link">
+        <span class="brand-icon">🚀</span>
+        <span class="brand-text">Zeno Docs</span>
+      </a>
+    </div>
+    
+    <div class="navbar-actions">
+      <a href="https://github.com/mine3krish/zeno" class="nav-link">
+        <span class="link-icon">⭐</span>
+        <span>GitHub</span>
+      </a>
+      <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">
+        <span class="theme-icon">🌙</span>
+      </button>
+    </div>
+  </div>
+</nav>
+  
+  <div class="docs-layout">
+    <aside class="docs-sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <h3>Documentation</h3>
+    <button class="sidebar-toggle" onclick="toggleSidebar()">
+      <span class="toggle-icon">×</span>
+    </button>
+  </div>
+  
+  <nav class="sidebar-nav">
+    <div class="nav-section">
+      <h4 class="nav-section-title">Getting Started</h4>
+      <ul class="nav-list">
+        <li><a href="/post/introduction-to-zeno/" class="nav-item">Introduction</a></li>
+        <li><a href="/post/installation/" class="nav-item">Installation</a></li>
+      </ul>
+    </div>
+    
+    <div class="nav-section">
+      <h4 class="nav-section-title">Core Concepts</h4>
+      <ul class="nav-list">
+        <li><a href="/post/configuration/" class="nav-item">Configuration</a></li>
+        <li><a href="/post/themes" class="nav-item">Themes</a></li>
+        <li><a href="/post/plugins" class="nav-item">Plugins</a></li>
+        <li><a href="/post/markdown" class="nav-item">Markdown</a></li>
+      </ul>
+    </div>
+  </nav>
+</aside>
+    
+    <main class="docs-main">
+      <div class="hero-section">
+        <div class="hero-badge">
+          <span class="badge-icon">🚀</span>
+          <span>Documentation</span>
+        </div>
+        <h1 class="hero-title">Zeno Docs</h1>
+        <p class="hero-subtitle">Blazing fast blogs for everyone</p>
+        <p class="hero-description">
+          A lightweight, plugin-first Markdown → Blog framework built with JavaScript. 
+          Simple, hackable, and extendable.
+        </p>
+        
+        <div class="hero-actions">
+          <a href="/post/introduction-to-zeno/" class="btn btn-primary">
+            <span>Get Started</span>
+            <span class="btn-icon">→</span>
+          </a>
+          <a href="https://github.com/mine3krish/zeno" class="btn btn-secondary">
+            <span class="btn-icon">⭐</span>
+            <span>Star on GitHub</span>
+          </a>
+        </div>
+        
+        <div class="hero-code">
+          <div class="code-header">
+            <div class="code-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="code-title">Quick Start</span>
+          </div>
+          <pre class="code-block"><code class="language-bash"># Create a new blog
+npx zeno-blog init mysite
+cd mysite
+
+# Build and serve
+zeno build
+zeno serve 3000</code></pre>
+        </div>
+      </div>
+      
+      <section class="features-section">
+        <h2>Core Features</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">📝</div>
+            <h3>Markdown to HTML</h3>
+            <p>Write posts in plain .md files with frontmatter support</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🎨</div>
+            <h3>Themes</h3>
+            <p>Simple folder-based themes with components</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔌</div>
+            <h3>Plugins</h3>
+            <p>Extend with hooks: onMarkdownParse, onRenderHTML, onPostBuild</p>
+          </div>
+        </div>
+      </section>
+      
+      <section class="docs-grid">
+        <h2>Documentation</h2>
+        <div class="docs-cards">
+          <div class="docs-card">
+  <div class="card-header">
+    <div class="card-icon">📚</div>
+    <h3 class="card-title">
+      <a href="/post/configuration/" class="card-link">Configuration</a>
+    </h3>
+  </div>
+  <p class="card-description">Configuration Zeno uses a single zeno.config.json file to configure your entire blog. Simple and straightforward. Basic Configuration Create zeno.config.json in your project root: { &quot;title&quot;:...</p>
+  <div class="card-footer">
+    <div class="card-tags">
+      <span class="card-tag">Guide</span>
+    </div>
+    <a href="/post/configuration/" class="card-arrow">→</a>
+  </div>
+</div><div class="docs-card">
+  <div class="card-header">
+    <div class="card-icon">📚</div>
+    <h3 class="card-title">
+      <a href="/post/installation/" class="card-link">Installation</a>
+    </h3>
+  </div>
+  <p class="card-description">Installation Prerequisites Node.js 16+ npm 7+ Check your versions: node --version npm --version Quick Install # Create a new blog npx zeno-blog init my-blog cd my-blog # Install dependencies npm insta...</p>
+  <div class="card-footer">
+    <div class="card-tags">
+      <span class="card-tag">Guide</span>
+    </div>
+    <a href="/post/installation/" class="card-arrow">→</a>
+  </div>
+</div><div class="docs-card">
+  <div class="card-header">
+    <div class="card-icon">📚</div>
+    <h3 class="card-title">
+      <a href="/post/introduction-to-zeno/" class="card-link">Introduction to Zeno</a>
+    </h3>
+  </div>
+  <p class="card-description">Welcome to Zeno — the blazing fast, plugin-first Markdown blog framework that makes creating beautiful blogs effortless. Whether you're a developer looking for a simple blogging solution or someone wh...</p>
+  <div class="card-footer">
+    <div class="card-tags">
+      <span class="card-tag">Guide</span>
+    </div>
+    <a href="/post/introduction-to-zeno/" class="card-arrow">→</a>
+  </div>
+</div><div class="docs-card">
+  <div class="card-header">
+    <div class="card-icon">📚</div>
+    <h3 class="card-title">
+      <a href="/post/markdown/" class="card-link">Markdown</a>
+    </h3>
+  </div>
+  <p class="card-description">Markdown Write your posts in Markdown with frontmatter metadata. Simple, clean, and version-controlled. Basic Post Structure --- title: &quot;My First Post&quot; date: &quot;2024-09-19&quot; tags: &qu...</p>
+  <div class="card-footer">
+    <div class="card-tags">
+      <span class="card-tag">Guide</span>
+    </div>
+    <a href="/post/markdown/" class="card-arrow">→</a>
+  </div>
+</div><div class="docs-card">
+  <div class="card-header">
+    <div class="card-icon">📚</div>
+    <h3 class="card-title">
+      <a href="/post/plugins/" class="card-link">Plugins</a>
+    </h3>
+  </div>
+  <p class="card-description">Plugins Plugins extend Zeno's functionality through simple hooks. Add features without bloating the core. Using Plugins Add to zeno.config.json: { &quot;plugins&quot;: [ { &quot;name&quot;: &quot;toc&...</p>
+  <div class="card-footer">
+    <div class="card-tags">
+      <span class="card-tag">Guide</span>
+    </div>
+    <a href="/post/plugins/" class="card-arrow">→</a>
+  </div>
+</div><div class="docs-card">
+  <div class="card-header">
+    <div class="card-icon">📚</div>
+    <h3 class="card-title">
+      <a href="/post/themes/" class="card-link">Themes</a>
+    </h3>
+  </div>
+  <p class="card-description">Themes Themes control how your blog looks. Simple folder-based system with HTML templates and CSS. Using Themes Set theme in zeno.config.json: { &quot;title&quot;: &quot;My Blog&quot;, &quot;theme&quo...</p>
+  <div class="card-footer">
+    <div class="card-tags">
+      <span class="card-tag">Guide</span>
+    </div>
+    <a href="/post/themes/" class="card-arrow">→</a>
+  </div>
+</div>
+        </div>
+      </section>
+    </main>
+  </div>
+  
+  <footer class="docs-footer">
+  <div class="footer-container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Zeno Docs</h4>
+        <p>Blazing fast blogs for everyone</p>
+        <div class="footer-links">
+          <a href="https://github.com/mine3krish/zeno" class="footer-link">GitHub</a>
+          <a href="https://npmjs.com/package/zeno-blog" class="footer-link">npm</a>
+          <!-- <a href="/changelog.html" class="footer-link">Changelog</a> -->
+        </div>
+      </div>
+      
+      <!-- <div class="footer-section">
+        <h4>Resources</h4>
+        <div class="footer-links">
+          <a href="/examples.html" class="footer-link">Examples</a>
+          <a href="/templates.html" class="footer-link">Templates</a>
+          <a href="/community.html" class="footer-link">Community</a>
+        </div>
+      </div>
+       -->
+
+      <div class="footer-section">
+        <h4>Support</h4>
+        <div class="footer-links">
+          <a href="https://github.com/mine3krish/zeno/issues" class="footer-link">Report Issues</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2025 Built with ❤️ and Zeno.</p>
+    </div>
+  </div>
+</footer>
+  <script>
+// Theme toggle
+function toggleTheme() {
+  const currentTheme = document.documentElement.getAttribute('data-theme');
+  const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+  
+  document.documentElement.setAttribute('data-theme', newTheme);
+  localStorage.setItem('theme', newTheme);
+  
+  const themeIcon = document.querySelector('.theme-icon');
+  if (themeIcon) {
+    themeIcon.textContent = newTheme === 'dark' ? '☀️' : '🌙';
+  }
+}
+
+// Sidebar toggle
+function toggleSidebar() {
+  const sidebar = document.getElementById('sidebar');
+  sidebar.classList.toggle('open');
+}
+
+// Initialize theme and other functionality
+document.addEventListener('DOMContentLoaded', function() {
+  // Initialize theme
+  const savedTheme = localStorage.getItem('theme') || 'light';
+  document.documentElement.setAttribute('data-theme', savedTheme);
+  
+  const themeIcon = document.querySelector('.theme-icon');
+  if (themeIcon) {
+    themeIcon.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
+  }
+  
+  // Setup search functionality
+  const searchInput = document.getElementById('searchInput');
+  const searchResults = document.getElementById('searchResults');
+  
+  if (searchInput && searchResults) {
+    searchInput.addEventListener('input', function(e) {
+      const query = e.target.value.toLowerCase();
+      
+      if (query.length > 2) {
+        // Mock search results - replace with actual search implementation
+        const mockResults = [
+          { title: 'Getting Started', url: '/getting-started.html' },
+          { title: 'Configuration', url: '/configuration.html' },
+          { title: 'Themes', url: '/themes.html' },
+          { title: 'Plugins', url: '/plugins.html' }
+        ].filter(item => item.title.toLowerCase().includes(query));
+        
+        if (mockResults.length > 0) {
+          searchResults.innerHTML = mockResults.map(result => 
+            `<a href="${result.url}" class="search-result-item">${result.title}</a>`
+          ).join('');
+          searchResults.style.display = 'block';
+        } else {
+          searchResults.innerHTML = '<div class="search-no-results">No results found</div>';
+          searchResults.style.display = 'block';
+        }
+      } else {
+        searchResults.style.display = 'none';
+      }
+    });
+    
+    // Hide search results when clicking outside
+    document.addEventListener('click', function(e) {
+      if (!searchInput.contains(e.target) && !searchResults.contains(e.target)) {
+        searchResults.style.display = 'none';
+      }
+    });
+  }
+  
+  // Set active navigation item
+  const currentPath = window.location.pathname;
+  const navItems = document.querySelectorAll('.nav-item');
+  navItems.forEach(item => {
+    if (item.getAttribute('href') === currentPath) {
+      item.classList.add('active');
+    }
+  });
+});
+</script>
+</body>
+</html>
